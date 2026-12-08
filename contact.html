@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — Мир космоса</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">🌌 Мир космоса</a>
+    <button class="burger" onclick="toggleMenu()">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="planets.html">Планеты</a></li>
+      <li><a href="orbits.html">Орбиты</a></li>
+      <li><a href="facts.html">Факты</a></li>
+      <li><a href="contact.html">Контакты</a></li>
+    </ul>
+  </header>
+
+  <section class="page-title">
+    <h1>Задать вопрос о космосе</h1>
+    <p>Заполните форму — и мы ответим</p>
+  </section>
+
+  <section class="form-section">
+    <form id="contactForm">
+      <label for="name">Имя:</label>
+      <input type="text" id="name" placeholder="Ваше имя">
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="you@example.com">
+
+      <label for="message">Сообщение:</label>
+      <textarea id="message" rows="5" placeholder="Ваш вопрос (мин. 10 символов)"></textarea>
+
+      <p id="formError" class="error"></p>
+      <button type="submit" class="btn">Отправить</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2024 Мир космоса. Курсовая работа.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

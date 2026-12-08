@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Орбиты — Мир космоса</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">🌌 Мир космоса</a>
+    <button class="burger" onclick="toggleMenu()">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="planets.html">Планеты</a></li>
+      <li><a href="orbits.html">Орбиты</a></li>
+      <li><a href="facts.html">Факты</a></li>
+      <li><a href="contact.html">Контакты</a></li>
+    </ul>
+  </header>
+
+  <section class="page-title">
+    <h1>Орбиты планет</h1>
+    <p>Наглядная схема вращения планет вокруг Солнца</p>
+    <button class="btn" onclick="toggleOrbits()">Пауза / Продолжить</button>
+  </section>
+
+  <section class="solar-system-wrapper">
+    <div class="solar-system" id="solarSystem">
+      <div class="sun"></div>
+
+      <div class="orbit orbit-mercury">
+        <div class="planet mercury" title="Меркурий"></div>
+      </div>
+      <div class="orbit orbit-venus">
+        <div class="planet venus" title="Венера"></div>
+      </div>
+      <div class="orbit orbit-earth">
+        <div class="planet earth" title="Земля"></div>
+      </div>
+      <div class="orbit orbit-mars">
+        <div class="planet mars" title="Марс"></div>
+      </div>
+      <div class="orbit orbit-jupiter">
+        <div class="planet jupiter" title="Юпитер"></div>
+      </div>
+      <div class="orbit orbit-saturn">
+        <div class="planet saturn" title="Сатурн"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2024 Мир космоса. Курсовая работа.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

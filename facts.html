@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Факты — Мир космоса</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">🌌 Мир космоса</a>
+    <button class="burger" onclick="toggleMenu()">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="planets.html">Планеты</a></li>
+      <li><a href="orbits.html">Орбиты</a></li>
+      <li><a href="facts.html">Факты</a></li>
+      <li><a href="contact.html">Контакты</a></li>
+    </ul>
+  </header>
+
+  <section class="page-title">
+    <h1>Интересные факты</h1>
+    <p>Нажмите на карточку, чтобы раскрыть факт</p>
+  </section>
+
+  <section class="facts-list">
+    <div class="fact-card" onclick="toggleFact(this)">
+      <h3>Факт о Юпитере</h3>
+      <p class="fact-text">Юпитер — самая большая планета Солнечной системы. Внутри него поместилось бы 1300 таких планет, как Земля.</p>
+    </div>
+    <div class="fact-card" onclick="toggleFact(this)">
+      <h3>Факт о Венере</h3>
+      <p class="fact-text">Венера вращается в обратную сторону — Солнце там встаёт на западе.</p>
+    </div>
+    <div class="fact-card" onclick="toggleFact(this)">
+      <h3>Факт о Сатурне</h3>
+      <p class="fact-text">Плотность Сатурна меньше плотности воды — он бы плавал в гигантском океане.</p>
+    </div>
+  <div class="fact-card" onclick="toggleFact(this)">
+    <h3>Факт о Солнце</h3>
+    <p class="fact-text">Солнце — звезда возрастом около 4,6 млрд лет. Оно содержит 99,86% всей массы Солнечной системы.</p>
+  </div>
+
+  <div class="fact-card" onclick="toggleFact(this)">
+    <h3>Факт о Меркурии</h3>
+    <p class="fact-text">Год на Меркурии короче его собственных суток: 88 земных дней против 59.</p>
+  </div>
+
+  <div class="fact-card" onclick="toggleFact(this)">
+    <h3>Факт о Венере</h3>
+    <p class="fact-text">Венера — самая горячая планета: около +465 °C. Жарче, чем на Меркурии, хотя Венера дальше от Солнца.</p>
+  </div>
+
+  <div class="fact-card" onclick="toggleFact(this)">
+    <h3>Факт о Земле</h3>
+    <p class="fact-text">Земля — самая плотная планета Солнечной системы. Луна удаляется от неё примерно на 3,8 см в год.</p>
+  </div>
+
+  <div class="fact-card" onclick="toggleFact(this)">
+    <h3>Факт о Марсе</h3>
+    <p class="fact-text">На Марсе находится гора Олимп — высочайший вулкан в системе, около 21 км.</p>
+  </div>
+
+  <div class="fact-card" onclick="toggleFact(this)">
+    <h3>Факт об Уране</h3>
+    <p class="fact-text">Уран вращается «лёжа на боку»: его ось наклонена почти на 98 градусов.</p>
+  </div>
+
+  <div class="fact-card" onclick="toggleFact(this)">
+    <h3>Факт о Нептуне</h3>
+    <p class="fact-text">На Нептуне самые быстрые ветры в Солнечной системе — до 2 100 км/ч.</p>
+  </div>
+  </section>
+
+  <section class="chart-section">
+    <h2>Сравнение размеров планет</h2>
+    <div class="size-chart">
+      <div class="bar" style="--h: 10%; background: #8c8c8c;">Меркурий</div>
+      <div class="bar" style="--h: 25%; background: #e6b800;">Венера</div>
+      <div class="bar" style="--h: 26%; background: #2e86de;">Земля</div>
+      <div class="bar" style="--h: 14%; background: #c0392b;">Марс</div>
+      <div class="bar" style="--h: 100%; background: #d4a373;">Юпитер</div>
+      <div class="bar" style="--h: 85%; background: #e0c68a;">Сатурн</div>
+      <div class="bar" style="--h: 40%; background: #7fd1d1;">Уран</div>
+      <div class="bar" style="--h: 39%; background: #3b6fd4;">Нептун</div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2024 Мир космоса. Курсовая работа.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

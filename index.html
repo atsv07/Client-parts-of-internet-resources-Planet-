@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мир космоса — Главная</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== ШАПКА С НАВИГАЦИЕЙ ===== -->
+  <header class="navbar">
+    <a href="index.html" class="logo">🌌 Мир космоса</a>
+    <button class="burger" onclick="toggleMenu()">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="planets.html">Планеты</a></li>
+      <li><a href="orbits.html">Орбиты</a></li>
+      <li><a href="facts.html">Факты</a></li>
+      <li><a href="contact.html">Контакты</a></li>
+    </ul>
+  </header>
+
+  <!-- ===== ЗАГОЛОВОК ===== -->
+  <section class="hero">
+    <h1>Добро пожаловать в Солнечную систему</h1>
+    <p>Изучите планеты, их орбиты и интересные факты</p>
+  </section>
+<!-- ===== БЛОК ПРО СОЛНЦЕ ===== -->
+<section class="sun-section">
+  <h2>☀️ Солнце — центр нашей системы</h2>
+  <div class="sun-info">
+    <img src="img/sun.jpg" alt="Солнце" class="sun-image">
+    <div class="sun-text">
+      <p><strong>Солнце</strong> — звезда, вокруг которой обращаются 
+      все планеты Солнечной системы. На него приходится 99,86% всей массы 
+      системы.</p>
+      <ul>
+        <li>Масса: 1.989 × 10³⁰ кг</li>
+        <li>Радиус: 696 340 км</li>
+        <li>Температура поверхности: ~5 500 °C</li>
+        <li>Температура ядра: ~15 000 000 °C</li>
+        <li>Возраст: ~4.6 млрд лет</li>
+      </ul>
+    </div>
+  </div>
+</section>
+  <!-- ===== КАРУСЕЛЬ ===== -->
+  <section class="carousel-section">
+    <h2>Планеты Солнечной системы</h2>
+    <div class="carousel-container">
+      <div class="carousel" id="carousel">
+        <div class="carousel-slide">
+             <a href="mercury.html">
+                <img src="img/mercury.jpg" alt="Меркурий">
+                <p>Меркурий</p>
+             </a>
+        </div>
+        <div class="carousel-slide">
+            <a href="venus.html">
+                <img src="img/venus.jpg" alt="Венера">
+                <p>Венера</p>
+            </a>
+        </div>
+        <div class="carousel-slide">
+            <a href="earth.html">
+                <img src="img/earth.jpg" alt="Земля">
+                <p>Земля</p>
+            </a>
+        </div>
+        <div class="carousel-slide">
+            <a href="mars.html">
+                <img src="img/mars.jpg" alt="Марс">
+                <p>Марс</p>
+            </a>
+        </div>
+        <div class="carousel-slide">
+            <a href="jupiter.html">
+                <img src="img/jupiter.jpg" alt="Юпитер">
+                <p>Юпитер</p>
+            </a>
+        </div>
+        <div class="carousel-slide">
+            <a href="saturn.html">
+                <img src="img/saturn.jpg" alt="Сатурн">
+                <p>Сатурн</p>
+            </a>
+        </div>
+        <div class="carousel-slide">
+            <a href="uranus.html">
+                <img src="img/uranus.jpg" alt="Уран">
+                <p>Уран</p>
+            </a>
+        </div>
+        <div class="carousel-slide">
+            <a href="neptune.html">
+                <img src="img/neptune.jpg" alt="Нептун">
+                <p>Нептун</p>
+            </a>
+        </div>
+      </div>
+      <button class="prev" onclick="moveSlide(-1)">&#10094;</button>
+      <button class="next" onclick="moveSlide(1)">&#10095;</button>
+    </div>
+  </section>
+
+  <!-- ===== ПОДВАЛ ===== -->
+  <footer>
+    <p>© 2024 Мир космоса. Курсовая работа.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
