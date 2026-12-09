@@ -1,4 +1,3 @@
-/* ===== СБРОС И БАЗА ===== */
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
 body {
@@ -10,7 +9,6 @@ body {
 
 img { max-width: 100%; height: auto; display: block; }
 
-/* ===== ШАПКА И НАВИГАЦИЯ ===== */
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -30,11 +28,9 @@ img { max-width: 100%; height: auto; display: block; }
 
 .burger { display: none; background: none; border: none; color: #fff; font-size: 1.5rem; cursor: pointer; }
 
-/* ===== HERO / ЗАГОЛОВКИ ===== */
 .hero, .page-title { text-align: center; padding: 40px 20px; }
 .hero h1, .page-title h1 { font-size: 2rem; color: #ffd700; margin-bottom: 10px; }
 
-/* ===== КАРУСЕЛЬ ===== */
 .carousel-section { padding: 30px 20px; text-align: center; }
 
 .carousel-container {
@@ -83,7 +79,6 @@ img { max-width: 100%; height: auto; display: block; }
 .next { right: 10px; }
 .prev:hover, .next:hover { background: #ffd700; color: #000; }
 
-/* ===== СЕТКА ПЛАНЕТ ===== */
 .planets-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -104,7 +99,6 @@ img { max-width: 100%; height: auto; display: block; }
 .planet-card h3 { color: #ffd700; margin-bottom: 8px; }
 .planet-card p { font-size: .9rem; }
 
-/* ===== ОРБИТЫ ===== */
 .solar-system-wrapper { display: flex; justify-content: center; padding: 40px 20px; }
 
 .solar-system {
@@ -161,7 +155,6 @@ img { max-width: 100%; height: auto; display: block; }
   to   { transform: translate(-50%, -50%) rotate(360deg); }
 }
 
-/* ===== ФАКТЫ ===== */
 .facts-list { padding: 20px 30px; display: grid; gap: 15px; max-width: 800px; margin: 0 auto; }
 
 .fact-card {
@@ -177,7 +170,6 @@ img { max-width: 100%; height: auto; display: block; }
 .fact-text { display: none; }
 .fact-card.open .fact-text { display: block; }
 
-/* ===== ГРАФИК ===== */
 .chart-section { padding: 40px 30px; text-align: center; }
 .chart-section h2 { margin-bottom: 20px; color: #ffd700; }
 
@@ -206,7 +198,6 @@ img { max-width: 100%; height: auto; display: block; }
   transition: height 1s ease;
 }
 
-/* ===== ФОРМА ===== */
 .form-section { max-width: 500px; margin: 30px auto; padding: 0 20px; }
 
 #contactForm { display: flex; flex-direction: column; gap: 12px; }
@@ -236,7 +227,6 @@ img { max-width: 100%; height: auto; display: block; }
 .btn:hover { background: #ffb700; }
 .error { color: #ff6b6b; font-size: .9rem; }
 
-/* ===== ПОДВАЛ ===== */
 footer {
   text-align: center;
   padding: 20px;
@@ -245,7 +235,6 @@ footer {
   font-size: .9rem;
 }
 
-/* ===== АДАПТИВНОСТЬ ===== */
 @media (max-width: 768px) {
   .burger { display: block; }
   .nav-links {
@@ -279,7 +268,6 @@ footer {
   .carousel-slide img { height: 160px; }
   .planet-card img { height: 120px; }
 }
-/* ===== СЕКЦИЯ ПРО СОЛНЦЕ ===== */
 .sun-section {
   padding: 40px 30px;
   max-width: 1000px;
@@ -319,14 +307,12 @@ footer {
   margin-bottom: 4px;
 }
 
-/* Адаптив */
 @media (max-width: 768px) {
   .sun-info {
     flex-direction: column;
     text-align: center;
   }
 }
-/* ===== ДЕТАЛЬНАЯ СТРАНИЦА ОБЪЕКТА ===== */
 .planet-detail {
   display: flex;
   gap: 30px;
@@ -362,7 +348,7 @@ footer {
     width: 200px;
     height: 200px;
   }
-}/* ===== ДЕТАЛЬНАЯ СТРАНИЦА ПЛАНЕТЫ ===== */
+}
 .planet-detail {
   display: flex;
   gap: 30px;
