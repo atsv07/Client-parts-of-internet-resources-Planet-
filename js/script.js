@@ -1,19 +1,13 @@
-/* ============================================================
-   1. БУРГЕР-МЕНЮ (работает на всех страницах)
-   ============================================================ */
 function toggleMenu() {
   const nav = document.getElementById('navLinks');
   if (nav) nav.classList.toggle('active');
 }
 
-/* ============================================================
-   2. КАРУСЕЛЬ (только index.html)
-   ============================================================ */
 let currentIndex = 0;
 
 function moveSlide(direction) {
   const carousel = document.getElementById('carousel');
-  if (!carousel) return; // если карусели нет на странице — выходим
+  if (!carousel) return;
 
   const slides = carousel.querySelectorAll('.carousel-slide');
   const total = slides.length;
@@ -25,25 +19,16 @@ function moveSlide(direction) {
   carousel.style.transform = `translateX(-${currentIndex * 100}%)`;
 }
 
-/* ============================================================
-   3. ПАУЗА ОРБИТ (только orbits.html)
-   ============================================================ */
 function toggleOrbits() {
   const system = document.getElementById('solarSystem');
   if (!system) return;
   system.classList.toggle('paused');
 }
 
-/* ============================================================
-   4. РАСКРЫТИЕ ФАКТОВ (только facts.html)
-   ============================================================ */
 function toggleFact(card) {
   card.classList.toggle('open');
 }
 
-/* ============================================================
-   5. ВАЛИДАЦИЯ ФОРМЫ (только contact.html)
-   ============================================================ */
 document.addEventListener('DOMContentLoaded', function () {
   const form = document.getElementById('contactForm');
   if (!form) return;
